@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackHumaira Privacy Policy</title>
+<style>
+body{font-family:system-ui,sans-serif;line-height:1.65;max-width:850px;margin:40px auto;padding:0 20px;color:#182230}
+h1,h2{line-height:1.25}.muted{color:#596579}
+</style>
+</head>
+<body>
+<main>
+<h1>TrackHumaira Privacy Policy</h1>
+<p class="muted">Effective date: [Add publication date]<br>Developer/publisher: [Add publisher name]<br>Contact: [Add a support email address]</p>
+
+<p>TrackHumaira is a read-only browser extension designed to identify selected tracking-related signals on the webpage the user chooses to scan. This policy explains what the extension accesses and how scan information is handled.</p>
+
+<h2>Information the extension accesses</h2>
+<p>When a user manually starts a scan, TrackHumaira inspects browser-visible information on the active webpage that is relevant to its detection features. Depending on the page, this can include script and resource URLs, selected inline script references, and the presence of a JavaScript dataLayer array.</p>
+<p>For DataLayer detection, the extension checks whether the array is present. It does not read or export the array's contents. The extension does not intentionally collect passwords, payment-card details, customer form entries, cookies, authentication tokens, private messages, or customer records.</p>
+
+<h2>How scan information is used</h2>
+<p>Scan information is processed locally in the browser to display detection results and, if the user chooses, to create a JSON report for the user to save. The extension is designed not to send scan results to a developer-operated backend.</p>
+<p>Exported reports are controlled by the user. If the user chooses to share an exported report, the recipient will be able to see the information contained in that file.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>activeTab:</strong> allows the extension to access the active tab after the user invokes it.</li>
+<li><strong>scripting:</strong> allows the extension to run its scanner on the active webpage after the user initiates a scan.</li>
+</ul>
+
+<h2>Sharing and sale</h2>
+<p>TrackHumaira is not designed to sell scan information or transmit scan reports to third parties. No developer-operated analytics or advertising service is intended to receive scan results.</p>
+
+<h2>Limitations</h2>
+<p>Detection is best-effort and based on browser-visible evidence. A detected signal does not prove that a tracking event was successfully processed. A signal marked “Not Detected” may still exist in a form the extension cannot observe. Browser resource timing may omit requests. TrackHumaira does not inspect GA4 POST request payloads and cannot independently verify server-side Meta Conversions API activity.</p>
+
+<h2>Changes to this policy</h2>
+<p>This policy may be updated if the extension's functionality or data practices change. The effective date above will be updated when a revised policy is published.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, contact: <strong>[Add a support email address]</strong>.</p>
+</main>
+</body>
+</html>
