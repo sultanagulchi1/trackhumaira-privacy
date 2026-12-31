@@ -1,46 +1,56 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrackHumaira Privacy Policy</title>
-<style>
-body{font-family:system-ui,sans-serif;line-height:1.65;max-width:850px;margin:40px auto;padding:0 20px;color:#182230}
-h1,h2{line-height:1.25}.muted{color:#596579}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrackHumaira Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the TrackHumaira read-only e-commerce tracking audit extension.">
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f5f7fb; }
+    main { max-width: 850px; margin: 40px auto; padding: 36px; background: #fff; border: 1px solid #e5e9f1; border-radius: 16px; }
+    h1, h2 { line-height: 1.25; color: #101a30; }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    a { color: #155eef; }
+    .meta { padding: 14px 18px; background: #f4f7fc; border-radius: 10px; }
+    @media (max-width: 600px) { main { margin: 0; padding: 24px 18px; border: 0; border-radius: 0; } }
+  </style>
 </head>
 <body>
 <main>
-<h1>TrackHumaira Privacy Policy</h1>
-<p class="muted">Effective date: [Add publication date]<br>Developer/publisher: [Add publisher name]<br>Contact: [Add a support email address]</p>
+  <h1>TrackHumaira Privacy Policy</h1>
+  <div class="meta">
+    <p><strong>Publisher:</strong> Gulchi Sultana<br>
+    <strong>Effective date:</strong> 30 December 2026<br>
+    <strong>Contact:</strong> <a href="mailto:trackhumaira.support1@gmail.com">trackhumaira.support1@gmail.com</a></p>
+  </div>
 
-<p>TrackHumaira is a read-only browser extension designed to identify selected tracking-related signals on the webpage the user chooses to scan. This policy explains what the extension accesses and how scan information is handled.</p>
+  <h2>1. About TrackHumaira</h2>
+  <p>TrackHumaira is a privacy-first, read-only browser extension designed to help users audit publicly observable e-commerce tracking signals on the webpage they choose to scan. A scan is initiated manually by the user.</p>
 
-<h2>Information the extension accesses</h2>
-<p>When a user manually starts a scan, TrackHumaira inspects browser-visible information on the active webpage that is relevant to its detection features. Depending on the page, this can include script and resource URLs, selected inline script references, and the presence of a JavaScript dataLayer array.</p>
-<p>For DataLayer detection, the extension checks whether the array is present. It does not read or export the array's contents. The extension does not intentionally collect passwords, payment-card details, customer form entries, cookies, authentication tokens, private messages, or customer records.</p>
+  <h2>2. Information the extension checks</h2>
+  <p>Depending on the page and what the browser makes observable, TrackHumaira may inspect script and resource URLs, selected references in inline scripts, and the presence of a <code>dataLayer</code> array. It checks only whether the dataLayer array is present; it does not read or collect the array's contents.</p>
+  <p>The extension is not designed to collect passwords, payment-card details, customer form entries, cookies, authentication tokens, private messages, or customer records.</p>
 
-<h2>How scan information is used</h2>
-<p>Scan information is processed locally in the browser to display detection results and, if the user chooses, to create a JSON report for the user to save. The extension is designed not to send scan results to a developer-operated backend.</p>
-<p>Exported reports are controlled by the user. If the user chooses to share an exported report, the recipient will be able to see the information contained in that file.</p>
+  <h2>3. How scan information is handled</h2>
+  <p>Scan checks are processed locally in the browser. The extension is designed not to upload scan results to a developer-operated backend. Users may choose to export a JSON report; an exported report is saved and handled by the user.</p>
+  <p>TrackHumaira is not designed to sell or share scan reports, or to send scan results to an advertising or analytics service operated by the publisher.</p>
 
-<h2>Permissions</h2>
-<ul>
-<li><strong>activeTab:</strong> allows the extension to access the active tab after the user invokes it.</li>
-<li><strong>scripting:</strong> allows the extension to run its scanner on the active webpage after the user initiates a scan.</li>
-</ul>
+  <h2>4. Browser permissions</h2>
+  <p>TrackHumaira uses the <code>activeTab</code> and <code>scripting</code> permissions to inspect the active webpage after the user initiates a scan. The extension is intended to be read-only and does not intentionally modify the website being scanned.</p>
 
-<h2>Sharing and sale</h2>
-<p>TrackHumaira is not designed to sell scan information or transmit scan reports to third parties. No developer-operated analytics or advertising service is intended to receive scan results.</p>
+  <h2>5. Detection limitations</h2>
+  <p>Tracking detection is best-effort. A detected signal does not prove that a tracking event is correctly configured or successfully processed. A signal that is not detected may still exist but be unavailable to the scanner. Browser Resource Timing may omit some requests. TrackHumaira does not inspect GA4 POST request bodies or payload contents and cannot verify server-side Meta Conversions API (CAPI) activity from the browser extension alone.</p>
 
-<h2>Limitations</h2>
-<p>Detection is best-effort and based on browser-visible evidence. A detected signal does not prove that a tracking event was successfully processed. A signal marked “Not Detected” may still exist in a form the extension cannot observe. Browser resource timing may omit requests. TrackHumaira does not inspect GA4 POST request payloads and cannot independently verify server-side Meta Conversions API activity.</p>
+  <h2>6. Children's privacy</h2>
+  <p>TrackHumaira is a technical website-auditing tool and is not designed to collect personal information from children.</p>
 
-<h2>Changes to this policy</h2>
-<p>This policy may be updated if the extension's functionality or data practices change. The effective date above will be updated when a revised policy is published.</p>
+  <h2>7. Changes to this policy</h2>
+  <p>This Privacy Policy may be updated if the extension's functionality or privacy practices change. The latest version will be published at this page.</p>
 
-<h2>Contact</h2>
-<p>For privacy questions, contact: <strong>[Add a support email address]</strong>.</p>
+  <h2>8. Contact</h2>
+  <p>For questions about this Privacy Policy or TrackHumaira's privacy practices, contact <a href="mailto:trackhumaira.support1@gmail.com">trackhumaira.support1@gmail.com</a>.</p>
 </main>
 </body>
 </html>
